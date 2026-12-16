@@ -15,7 +15,7 @@ pytest-logbook
 pytest-mock
 pytest-xdist
 pytz
-tox>=3.13
+tox>=4.68.4
 twine
 types-colorama
 types-PyYAML
